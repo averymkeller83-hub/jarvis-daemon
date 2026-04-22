@@ -1,0 +1,9 @@
+{
+  "name": "jarvis-daemon",
+  "version": "1.0.0",
+  "description": "JARVIS daemon — connects your Mac to JARVIS Cloud",
+  "private": true,
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
